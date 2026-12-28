@@ -1,0 +1,21 @@
+--atlas -f rgba8888 -z auto
+map.png
+owl0.png
+owl1.png
+owl2.png
+owl3.png
+owl4.png
+owl5.png
+bear.png
+mouse0_0.png
+mouse0_1.png
+mouse1_0.png
+mouse1_1.png
+mouse2_0.png
+mouse2_1.png
+mouse3_0.png
+mouse3_1.png
+mouse4_0.png
+mouse4_1.png
+rat0.png
+rat1.png
